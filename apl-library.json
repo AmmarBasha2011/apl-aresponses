@@ -3,7 +3,7 @@
  "package": "aresponses",
  "version": "1.0.0",
  "title": "مكتبة aresponses للغة APL",
- "description": "مكتبة aresponses للغة APL. كلمات عربية للغة APL تلف حزمة aresponses.",
+ "description": "محاكاة ردود الطلبات في اختبارات asyncio بأسماء عربية: بناء الردود والمسارات.",
  "entry": "aresponses_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
